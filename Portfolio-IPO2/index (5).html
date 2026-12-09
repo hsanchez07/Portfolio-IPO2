@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugo Sánchez Rojas · Portfolio ASIX</title>
+<meta name="description" content="Portfolio de Hugo Sánchez Rojas, estudiante de ASIX en La Salle Gràcia (Barcelona): sistemas, redes, bases de datos y desarrollo web.">
+<meta property="og:title" content="Hugo Sánchez Rojas · Portfolio ASIX"><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hugo Sánchez Rojas","jobTitle":"Estudiante de ASIX","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"},"email":"hugosanchezrojas.07@gmail.com","sameAs":["https://github.com/hsanchez07","https://www.linkedin.com/in/hugo-s%C3%A1nchez-rojas-18648b3a9/"]}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23ff4d00'/><text x='50' y='68' font-size='52' font-family='sans-serif' font-weight='900' text-anchor='middle' fill='%23111'>HS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f5;--ink:#111;--mu:#5d5d58;--ln:#111;--ac:#ff4d00;--ai:#111;--sf:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111;--ink:#f3f3ef;--mu:#a3a39b;--ln:#f3f3ef;--ac:#ff5a1f;--sf:#1b1b1a}}
+:root[data-theme="dark"]{--bg:#111;--ink:#f3f3ef;--mu:#a3a39b;--ln:#f3f3ef;--ac:#ff5a1f;--sf:#1b1b1a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font:500 .8rem 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em}
+header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:2px solid var(--ln)}
+.hb{display:flex;align-items:center;gap:20px;height:56px}
+.hb .logo{font-weight:900;font-stretch:125%;text-decoration:none;font-size:1.1rem;margin-right:auto}
+.hb nav{display:flex;gap:18px}.hb nav a{text-decoration:none;position:relative}
+.hb nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.hb nav a:hover::after,.hb nav a.on::after{transform:scaleX(1)}
+.sq{border:2px solid var(--ln);background:var(--sf);padding:6px 12px;transition:transform .15s,box-shadow .15s}
+.sq:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ln)}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--ac);z-index:60}
+section{padding:90px 0;border-bottom:2px solid var(--ln)}
+.sh{display:flex;align-items:baseline;gap:18px;margin-bottom:40px}
+.sh .n{color:var(--ac)}.sh h2{margin:0;font-size:clamp(2.2rem,6vw,4.4rem);font-weight:900;font-stretch:125%;line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0ms)}.rv.in{opacity:1;transform:none}
+.hero{padding:56px 0 0;border-bottom:2px solid var(--ln)}
+h1{margin:0;font-size:clamp(3rem,14.5vw,12rem);font-weight:900;font-stretch:125%;line-height:.86;letter-spacing:-.045em;text-transform:uppercase}
+h1 span{display:block;overflow:hidden}h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+h1 span:nth-child(2) i{animation-delay:.12s;color:var(--ac)}
+@keyframes up{to{transform:none}}
+.hrow{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;padding:34px 0 40px;align-items:end}
+.hrow p{margin:0 0 20px;font-size:1.15rem;max-width:46ch}
+.role{display:inline-block;background:var(--ac);color:var(--ai);padding:2px 12px;font-weight:700;margin-bottom:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border:2px solid var(--ln);padding:11px 20px;background:var(--sf);transition:transform .15s,box-shadow .15s}
+.btn.p{background:var(--ac);color:var(--ai)}.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ln)}
+.hmeta{display:grid;gap:8px}.hmeta div{display:flex;justify-content:space-between;border-bottom:1px solid var(--ln);padding-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ln)}
+.stat{padding:22px 24px;border-right:2px solid var(--ln)}.stat:last-child{border:0}
+.stat b{display:block;font-size:3rem;font-weight:900;font-stretch:125%;line-height:1}.stat span{color:var(--mu)}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:50px}
+.about p{margin:0 0 16px;font-size:1.12rem}.facts{margin:0;padding:0;list-style:none;border-top:2px solid var(--ln)}
+.facts li{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--ln)}.facts span{color:var(--mu)}.facts b{text-align:right}
+.tabs{display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap}
+.tab{border:2px solid var(--ln);background:var(--sf);padding:7px 16px;font-weight:600}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.grp{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));border-top:2px solid var(--ln);border-left:2px solid var(--ln)}
+.cell{padding:22px;border-right:2px solid var(--ln);border-bottom:2px solid var(--ln);transition:background .2s}
+.cell:hover{background:var(--ac);color:var(--ai)}.cell h3{margin:0 0 14px;font-size:1.05rem;font-weight:800;text-transform:uppercase}
+.tg{display:flex;flex-wrap:wrap;gap:6px}.tg span{border:1.5px solid currentColor;padding:2px 10px;font:500 .82rem 'DM Mono',monospace}
+.soft{border-top:2px solid var(--ln)}
+.soft div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--ln);font-weight:600}
+.seg{display:flex;gap:4px}.seg i{width:26px;height:12px;border:2px solid var(--ln)}
+.in .seg i.f{background:var(--ac);transition:background .3s calc(var(--i)*120ms + 200ms)}
+.plist{border-top:2px solid var(--ln)}
+.prow{display:grid;grid-template-columns:60px 1.4fr 1.6fr auto;gap:18px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:2px solid var(--ln);padding:24px 8px;transition:background .25s,padding .25s}
+.prow:hover,.prow[aria-expanded="true"]{background:var(--ac);color:var(--ai);padding-left:20px}
+.prow h3{margin:0;font-size:clamp(1.3rem,3vw,2rem);font-weight:900;font-stretch:112%;letter-spacing:-.02em}
+.prow .ar{font-size:1.6rem;font-weight:700;transition:transform .3s}.prow[aria-expanded="true"] .ar{transform:rotate(90deg)}
+.pp{display:none;border-bottom:2px solid var(--ln);padding:26px 8px 30px 86px;background:var(--sf);animation:op .4s}
+.pp.open{display:grid;grid-template-columns:1fr 1fr;gap:30px}@keyframes op{from{opacity:0;transform:translateY(-8px)}}
+.pp h4{margin:0 0 8px}.pp p,.pp ul{margin:0}.pp ul{padding-left:18px}.pp .tg{grid-column:1/-1}
+.tl{border-top:2px solid var(--ln)}
+.tr{display:grid;grid-template-columns:230px 1fr;gap:30px;padding:26px 0;border-bottom:1px solid var(--ln)}
+.tr h3{margin:0;font-size:1.35rem;font-weight:800}.tr .o{color:var(--mu)}.tr ul{margin:10px 0 0;padding-left:18px}
+.langs{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--ln)}
+.lang{padding:26px;border-right:2px solid var(--ln)}.lang:last-child{border:0}
+.lang h3{margin:0;font-size:2rem;font-weight:900;font-stretch:112%;text-transform:uppercase}.lang p{margin:2px 0 16px;color:var(--mu)}
+.mailbig{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:2px solid var(--ln);padding:0 0 18px;font-size:clamp(1.4rem,5.2vw,3.6rem);font-weight:900;font-stretch:112%;letter-spacing:-.03em;word-break:break-all;transition:color .2s}
+.mailbig:hover{color:var(--ac)}
+.cg{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;margin-top:40px}.links{display:grid;gap:0;align-content:start;border-top:2px solid var(--ln)}
+.links a{display:flex;justify-content:space-between;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--ln);font-weight:700;transition:padding .2s,color .2s}.links a:hover{padding-left:12px;color:var(--ac)}
+form{display:grid;gap:14px}label{display:grid;gap:5px;font-weight:600;font-size:.92rem}
+input,textarea{font:inherit;color:var(--ink);background:var(--sf);border:2px solid var(--ln);padding:10px 12px;border-radius:0}
+textarea{min-height:120px;resize:vertical}input:focus,textarea:focus{outline:3px solid var(--ac);outline-offset:0}
+footer{padding:26px 0}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+dialog{border:2px solid var(--ln);background:var(--bg);color:var(--ink);padding:0;width:92%;max-width:560px;border-radius:0;box-shadow:8px 8px 0 var(--ac);margin-top:12vh;animation:op .25s}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+#q{width:100%;border:0;border-bottom:2px solid var(--ln);padding:16px 18px;font-size:1.1rem;background:var(--bg);outline:0}
+#ql{list-style:none;margin:0;padding:6px;max-height:320px;overflow:auto}
+#ql li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;cursor:pointer}
+#ql li[aria-selected="true"]{background:var(--ac);color:var(--ai)}#ql small{opacity:.7}
+@media (max-width:860px){.hb nav{display:none}.hrow,.about,.cg,.pp.open{grid-template-columns:1fr}.pp{padding-left:20px}.stats,.langs{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2),.lang:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:2px solid var(--ln)}.lang:nth-child(-n+2){border-bottom:2px solid var(--ln)}.prow{grid-template-columns:36px 1fr auto}.prow .tg,.prow .kd{display:none}.tr{grid-template-columns:1fr;gap:6px}}
+@media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,h1 span i{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="wrap hb">
+<a class="logo" href="#inicio">HS®</a>
+<nav class="mono" aria-label="Principal"><a href="#sobre-mi">Sobre mí</a><a href="#skills">Skills</a><a href="#proyectos">Proyectos</a><a href="#trayectoria">Trayectoria</a><a href="#idiomas">Idiomas</a><a href="#contacto">Contacto</a></nav>
+<span class="mono" id="clock" title="Hora en Barcelona"></span>
+<button class="sq mono" id="open" aria-label="Abrir menú de comandos">Menú · Ctrl K</button>
+<button class="sq mono" id="theme" aria-label="Cambiar tema claro u oscuro">◐</button>
+</div></header>
+
+<main>
+<div class="hero" id="inicio"><div class="wrap">
+<span class="mono">Portfolio · 2026 · Barcelona</span>
+<h1 aria-label="Hugo Sánchez"><span><i>Hugo</i></span><span><i>Sánchez</i></span></h1>
+<div class="hrow">
+<div><span class="role" id="role"></span>
+<p>Estudio ASIX en La Salle Gràcia. Monto servidores, trabajo con bases de datos y programo mis propias webs, con experiencia previa de cara al cliente.</p>
+<div class="btns"><a class="btn p" href="#proyectos">Ver proyectos →</a><a class="btn" href="CV-Hugo-Sanchez.pdf" download>Descargar CV</a><a class="btn" href="https://github.com/hsanchez07" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/hugo-s%C3%A1nchez-rojas-18648b3a9/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="hmeta mono"><div><span>Ubicación</span><b>Barcelona, ES</b></div><div><span>Estudios</span><b>ASIX 2025–</b></div><div><span>Idiomas</span><b>CA · ES · EN · FR</b></div></div>
+</div></div>
+<div class="stats" id="stats"></div></div>
+
+<section id="sobre-mi"><div class="wrap">
+<div class="sh rv"><span class="n mono">01</span><h2>Sobre mí</h2></div>
+<div class="about">
+<div class="rv"><p>Estoy cursando el ciclo superior de ASIX en La Salle Gràcia. Voy por primer año, así que sigo aprendiendo mucho, pero ya trabajo con desarrollo web, bases de datos y sistemas, y tengo claro que quiero mejorar dentro de la informática.</p>
+<p>Antes de ASIX trabajé en joyería, comercio y formación, y como monitor de campus. De ahí saco una comunicación clara con el cliente, adaptabilidad y trabajo en equipo, que aplico también en proyectos técnicos.</p>
+<p>Fuera de clase me gustan el gimnasio y las rutas en moto.</p></div>
+<ul class="facts rv" style="--d:120ms"><li><span>Vivo en</span><b>Barcelona, Cataluña</b></li><li><span>Estudios</span><b>ASIX · La Salle Gràcia</b></li><li><span>Idiomas</span><b>Catalán, español, inglés, francés</b></li><li><span>Intereses</span><b>Web, bases de datos, sistemas</b></li><li><span>Aficiones</span><b>Gimnasio, rutas en moto</b></li></ul>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="sh rv"><span class="n mono">02</span><h2>Skills</h2></div>
+<div class="tabs rv" role="group" aria-label="Tipo de skills"><button class="tab" data-k="hard" aria-pressed="true">Hard skills</button><button class="tab" data-k="soft" aria-pressed="false">Soft skills</button></div>
+<div id="sk"></div></div></section>
+
+<section id="proyectos"><div class="wrap">
+<div class="sh rv"><span class="n mono">03</span><h2>Proyectos</h2></div>
+<div class="tabs rv" role="group" aria-label="Filtrar proyectos"><button class="tab" data-f="todos" aria-pressed="true">Todos</button><button class="tab" data-f="clase" aria-pressed="false">De clase</button><button class="tab" data-f="personal" aria-pressed="false">Personales</button></div>
+<div class="plist" id="pl"></div></div></section>
+
+<section id="trayectoria"><div class="wrap">
+<div class="sh rv"><span class="n mono">04</span><h2>Trayectoria</h2></div>
+<div class="tabs rv" role="group" aria-label="Tipo de trayectoria"><button class="tab" data-t="exp" aria-pressed="true">Experiencia</button><button class="tab" data-t="edu" aria-pressed="false">Formación</button></div>
+<div class="tl" id="tl"></div></div></section>
+
+<section id="idiomas"><div class="wrap">
+<div class="sh rv"><span class="n mono">05</span><h2>Idiomas</h2></div>
+<div class="langs" id="lg"></div></div></section>
+
+<section id="contacto" style="border:0"><div class="wrap">
+<div class="sh rv"><span class="n mono">06</span><h2>Contacto</h2></div>
+<button class="mailbig rv" id="mail" aria-label="Copiar correo"><span id="mt">hugosanchezrojas.07@gmail.com</span> ↗</button>
+<div class="cg">
+<div class="links rv"><a href="https://www.linkedin.com/in/hugo-s%C3%A1nchez-rojas-18648b3a9/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a><a href="https://github.com/hsanchez07/Portafolio" target="_blank" rel="noopener">GitHub <span>↗</span></a><a href="CV-Hugo-Sanchez.pdf" download>Descargar CV <span>↓</span></a></div>
+<form class="rv" id="cf" style="--d:120ms"><label>Nombre<input id="fn" required autocomplete="name"></label><label>Tu correo<input id="fe" type="email" required autocomplete="email"></label><label>Mensaje<textarea id="fm" required></textarea></label><button class="btn p" type="submit">Abrir en mi correo →</button></form>
+</div></div></section>
+</main>
+<footer><div class="wrap mono"><span>© 2026 Hugo Sánchez Rojas</span><span>Barcelona · Hecho con HTML, CSS y JS</span></div></footer>
+
+<dialog id="pal" aria-label="Menú de comandos"><input id="q" placeholder="Escribe para buscar: secciones, proyectos, acciones…" autocomplete="off" aria-label="Buscar"><ul id="ql" role="listbox"></ul></dialog>
+
+<script>
+/* ===== EDITA AQUÍ TUS DATOS ===== */
+const GH="https://github.com/hsanchez07/Portafolio";
+const ROLES=["Estudiante de ASIX","Sistemas y redes","Bases de datos","Desarrollo web"];
+const HARD=[["Desarrollo web",["HTML5","CSS3","JavaScript","Diseño responsive"]],["Bases de datos",["MySQL"]],["Sistemas",["Ubuntu Server","Windows Server","VirtualBox"]],["Electrónica e IoT",["ESP32","Microcontroladores"]],["Herramientas",["Visual Studio Code","Git","GitHub","GitHub Pages"]]];
+const SOFT=[["Trabajo en equipo",5],["Ganas de aprender",5],["Preparación de pedidos",5],["Adaptabilidad",4],["Comunicación efectiva",4],["Comunicación",4],["Resolución de problemas",4],["Resolución de conflictos",4],["Atención al cliente",4],["Venta",4],["Redes sociales",4],["Liderazgo",3]];
+const LANGS=[["Catalán","Nativo",5],["Español","Nativo",5],["Inglés","Nivel muy bueno",4],["Francés","Nivel básico",1]];
+const EXP=[
+{r:"Asesor Comercial",o:"Northius · Barcelona",w:"jun 2026 – sept 2026",b:["Asesoré a clientes para identificar opciones formativas acordes a sus necesidades.","Informé sobre la oferta educativa y acompañé el proceso comercial hasta la decisión.","Atendí consultas y di seguimiento a clientes potenciales en Barcelona."]},
+{r:"Sales Assistant",o:"Ametller Origen · Barcelona",w:"ene 2026 – abr 2026",b:["Impulsé las ventas y fidelicé a la clientela.","Realicé operaciones y cuadre de caja.","Repuse productos y mantuve la imagen y el orden de la tienda."]},
+{r:"Monitor de Campus de Verano",o:"Viaró Global School · Sant Cugat del Vallès",w:"jul 2025 – sept 2025",b:["Organicé y dinamicé juegos y actividades grupales.","Creé un ambiente seguro, divertido y educativo.","Fomenté el trabajo en equipo, el compañerismo y el respeto."]},
+{r:"Sales Assistant",o:"Ketty&Lord (joyería) · Sant Cugat del Vallès",w:"ene 2021 – dic 2022",b:["Atendí a clientes y realicé ventas.","Preparé pedidos y participé en ferias.","Gestioné las redes sociales de la tienda."]}];
+const EDU=[
+{r:"Grado Superior en ASIX",o:"La Salle Gràcia · Barcelona",w:"sept 2025 – presente",b:["Administración de Sistemas Informáticos en Red.","Sistemas operativos, servidores, redes y bases de datos.","Desarrollo web como complemento y proyectos propios."]},
+{r:"Bachillerato",o:"Viaró Global School",w:"sept 2024 – jun 2025",b:["Bachillerato completado en Viaró Global School."]}];
+const PROJ=[
+{t:"Proyecto ESP32",k:"clase",d:"Proyecto de clase con un microcontrolador ESP32 para conectar hardware con el mundo digital.",hice:["Programé el ESP32 y monté el circuito","Leí datos de sensores y los envié por WiFi","Probé y depuré el funcionamiento"],apr:"Cómo un microcontrolador conecta hardware, código y red, y cómo depurar un montaje físico.",tags:["ESP32","IoT","Microcontroladores"],url:GH},
+{t:"Servidores en máquinas virtuales",k:"clase",d:"Laboratorio de sistemas con Ubuntu Server y Windows Server sobre VirtualBox.",hice:["Instalé y configuré Ubuntu Server y Windows Server","Creé un entorno virtual aislado para practicar","Documenté los pasos de cada configuración"],apr:"Administración básica de servidores y por qué la virtualización es clave para probar sin riesgo.",tags:["Ubuntu Server","Windows Server","VirtualBox"],url:GH},
+{t:"Base de datos MySQL",k:"clase",d:"Diseño y consulta de bases de datos relacionales con MySQL.",hice:["Diseñé tablas y relaciones","Escribí consultas SQL","Probé la integridad de los datos"],apr:"Modelado relacional y cómo estructurar los datos antes de programar.",tags:["MySQL","SQL"],url:GH},
+{t:"Mis páginas web",k:"personal",d:"Webs que diseño y programo por mi cuenta, de la idea al resultado publicado.",hice:["Diseñé interfaces responsive","Programé la interacción con JavaScript","Publiqué con GitHub Pages"],apr:"Diseño adaptable, organización del código y publicación de un sitio real.",tags:["HTML5","CSS3","JavaScript","GitHub Pages"],url:GH},
+{t:"Este portfolio",k:"personal",d:"Portfolio con diseño editorial, menú de comandos y animaciones al hacer scroll.",hice:["Lo diseñé y programé de cero en un solo archivo","Creé el menú de comandos con teclado","Lo publiqué con GitHub Pages"],apr:"Diseño tipográfico, accesibilidad y cómo presentar mi trabajo.",tags:["HTML5","CSS3","JavaScript"],url:GH}];
+/* ================================= */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const tg=a=>a.map(t=>`<span>${t}</span>`).join('');
+const seg=n=>`<span class="seg" role="img" aria-label="Nivel ${n} de 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'f':''}" style="--i:${i}"></i>`).join('')}</span>`;
+// revelado + contadores
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);
+ const n=t.querySelector('[data-n]');if(n){const to=+n.dataset.n,t0=performance.now();(function f(now){const p=Math.min((now-t0)/1100,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}}),{threshold:.12});
+const watch=()=>$$('.rv:not(.w)').forEach(e=>{e.classList.add('w');io.observe(e)});
+// reloj de Barcelona y rol rotatorio
+const tick=()=>$('#clock').textContent='BCN '+new Date().toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit'});tick();setInterval(tick,30000);
+let ri=0;$('#role').textContent=ROLES[0];if(!RM)setInterval(()=>{ri=(ri+1)%ROLES.length;$('#role').textContent=ROLES[ri]},2400);
+// stats
+const nT=HARD.reduce((a,g)=>a+g[1].length,0);
+$('#stats').innerHTML=[[EXP.length,"experiencias"],[nT,"tecnologías"],[PROJ.length,"proyectos"],[LANGS.length,"idiomas"]].map(([n,l],i)=>`<div class="stat rv" style="--d:${i*90}ms"><b data-n="${n}">0</b><span>${l}</span></div>`).join('');
+// tema + progreso
+$('#theme').onclick=()=>{const d=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;root.dataset.theme=d?'light':'dark'};
+addEventListener('scroll',()=>{$('#bar').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+// skills
+function skills(k){$('#sk').innerHTML=k==='hard'?`<div class="grp">${HARD.map(([g,l],i)=>`<div class="cell rv" style="--d:${i*70}ms"><h3>${g}</h3><div class="tg">${tg(l)}</div></div>`).join('')}</div>`:`<div class="soft">${SOFT.map(([n,v],i)=>`<div class="rv" style="--d:${i*40}ms">${n}${seg(v)}</div>`).join('')}</div>`;watch()}
+$$('[data-k]').forEach(b=>b.onclick=()=>{$$('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));skills(b.dataset.k)});skills('hard');
+// proyectos (lista desplegable)
+function proj(f){$('#pl').innerHTML=PROJ.map((p,i)=>({p,i})).filter(({p})=>f==='todos'||p.k===f).map(({p,i},j)=>`<div class="rv" style="--d:${j*80}ms"><button class="prow" aria-expanded="false" data-i="${i}"><span class="mono">0${i+1}</span><h3>${p.t}</h3><div class="tg">${tg(p.tags.slice(0,3))}</div><span class="mono kd">${p.k==='clase'?'Clase':'Personal'}</span><span class="ar" aria-hidden="true">→</span></button>
+<div class="pp"><div><h4>Qué es</h4><p>${p.d}</p><h4 style="margin-top:16px">Qué aprendí</h4><p>${p.apr}</p></div><div><h4>Qué hice</h4><ul>${p.hice.map(x=>`<li>${x}</li>`).join('')}</ul><p style="margin-top:16px"><a href="${p.url}" target="_blank" rel="noopener"><b>Ver en GitHub ↗</b></a></p></div><div class="tg">${tg(p.tags)}</div></div></div>`).join('');watch()}
+$$('[data-f]').forEach(b=>b.onclick=()=>{$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));proj(b.dataset.f)});
+$('#pl').onclick=e=>{const b=e.target.closest('.prow');if(!b)return;const o=b.getAttribute('aria-expanded')==='true';$$('.prow').forEach(x=>{x.setAttribute('aria-expanded','false');x.nextElementSibling.classList.remove('open')});if(!o){b.setAttribute('aria-expanded','true');b.nextElementSibling.classList.add('open')}};
+proj('todos');
+// trayectoria
+function tl(k){$('#tl').innerHTML=(k==='exp'?EXP:EDU).map((e,i)=>`<div class="tr rv" style="--d:${i*90}ms"><span class="mono">${e.w}</span><div><h3>${e.r}</h3><div class="o">${e.o}</div><ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');watch()}
+$$('[data-t]').forEach(b=>b.onclick=()=>{$$('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b));tl(b.dataset.t)});tl('exp');
+// idiomas
+$('#lg').innerHTML=LANGS.map(([n,l,d],i)=>`<div class="lang rv" style="--d:${i*100}ms"><h3>${n}</h3><p>${l}</p>${seg(d)}</div>`).join('');
+// contacto
+const MAIL='hugosanchezrojas.07@gmail.com';
+const copy=async()=>{const t=$('#mt');try{await navigator.clipboard.writeText(MAIL);t.textContent='¡Copiado!'}catch{t.textContent='Cópialo a mano'}setTimeout(()=>t.textContent=MAIL,1600)};
+$('#mail').onclick=copy;
+$('#cf').onsubmit=e=>{e.preventDefault();location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Contacto desde tu portfolio')}&body=${encodeURIComponent($('#fm').value+'\n\n'+$('#fn').value+' ('+$('#fe').value+')')}`};
+// nav activa
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('.hb nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+$$('main section').forEach(s=>nio.observe(s));watch();
+// menú de comandos (Ctrl/⌘ + K  o  /)
+const go=h=>()=>{location.hash=h};
+const ITEMS=[["Ir a Sobre mí","Sección",go('#sobre-mi')],["Ir a Skills","Sección",go('#skills')],["Ir a Proyectos","Sección",go('#proyectos')],["Ir a Trayectoria","Sección",go('#trayectoria')],["Ir a Idiomas","Sección",go('#idiomas')],["Ir a Contacto","Sección",go('#contacto')],
+ ...PROJ.map((p,i)=>["Proyecto: "+p.t,p.k==='clase'?'De clase':'Personal',()=>{location.hash='#proyectos';setTimeout(()=>{const b=$$('.prow').find(x=>x.dataset.i==i);if(b)b.click()},350)}]),
+ ["Copiar correo","Acción",copy],["Descargar CV","Acción",()=>{const a=document.createElement('a');a.href='CV-Hugo-Sanchez.pdf';a.download='';a.click()}],
+ ["Abrir LinkedIn","Enlace",()=>open('https://www.linkedin.com/in/hugo-s%C3%A1nchez-rojas-18648b3a9/','_blank')],["Abrir GitHub","Enlace",()=>open('https://github.com/hsanchez07/Portafolio','_blank')],["Cambiar tema","Acción",()=>$('#theme').click()]];
+const pal=$('#pal'),q=$('#q'),ql=$('#ql');let cur=[],sel=0;
+function draw(){const v=q.value.toLowerCase().trim();cur=ITEMS.filter(i=>i[0].toLowerCase().includes(v));sel=0;ql.innerHTML=cur.map((i,n)=>`<li role="option" data-n="${n}" aria-selected="${n==0}">${i[0]}<small class="mono">${i[1]}</small></li>`).join('')||'<li>Sin resultados</li>'}
+const mark=()=>$$('#ql li').forEach((l,n)=>l.setAttribute('aria-selected',n===sel));
+const run=n=>{const i=cur[n];if(!i)return;pal.close();i[2]()};
+const openPal=()=>{q.value='';draw();pal.showModal();q.focus()};
+$('#open').onclick=openPal;
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.open?pal.close():openPal()}else if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!pal.open){e.preventDefault();openPal()}});
+q.addEventListener('input',draw);
+q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){sel=Math.min(sel+1,cur.length-1);mark();e.preventDefault()}else if(e.key==='ArrowUp'){sel=Math.max(sel-1,0);mark();e.preventDefault()}else if(e.key==='Enter')run(sel)});
+ql.onclick=e=>{const l=e.target.closest('li[data-n]');if(l)run(+l.dataset.n)};
+pal.addEventListener('click',e=>{if(e.target===pal)pal.close()});
+</script>
+</body>
+</html>
